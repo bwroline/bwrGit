@@ -1,0 +1,31 @@
+# Ignore local environment variables (sensitive data)
+.env
+.env.local
+.adb
+.git
+
+
+# Ignore large dependency folders
+node_modules/
+jspm_packages/
+
+# Ignore build artifacts and temporary folders
+dist/
+build/
+.cache/
+__pycache__/
+bmu0
+
+
+# Ignore log files
+*.log
+npm-debug.log*
+
+# Ignore OS-specific system files
+.DS_Store
+Thumbs.db
+
+# Ignore personal IDE/Editor settings
+.vscode/
+.idea/
+*.swp
